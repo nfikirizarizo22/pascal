@@ -1,283 +1,1483 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>HTML + CSS</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>Pascal Niyomukiza - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#6366f1",
+              "bg-light": "#FFFFFF",
+              "bg-dark": "#1a1a1a",
+            },
+            animation: {
+              "fade-in": "fadeIn 0.6s ease-in-out",
+              "slide-up": "slideUp 0.6s ease-out",
+              "bounce-slow": "bounce 2s infinite",
+              "spin-slow": "spin 8s linear infinite",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+      @keyframes slideUp {
+        from {
+          transform: translateY(30px);
+          opacity: 0;
+        }
+        to {
+          transform: translateY(0);
+          opacity: 1;
+        }
+      }
+      .section-active {
+        animation: fade-in 0.6s ease-in-out;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      .nav-link.active {
+        color: #6366f1;
+      }
+      .skill-tag {
+        @apply px-3 py-1 rounded-full text-sm font-medium;
+      }
+    </style>
   </head>
-  <body>
-    <section class="one" id="home">
-      <div class="header">
-        <div class="Porfolio">
-          <h1>Portfolio</h1>
-        </div>
-        <ul class="nav-bar">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#portfolio">Portfolio</a></li>
-          <li><a href="#galleries">Galleries</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </div>
-      <div class="main-section">
-        <div class="left">
-          <div class="p1">
-            <p>Hi, I'm<span class="name">Pascal Niyomukiza</span></p>
-          </div>
-          <div class="p2">
-            <p>Full stack developer& UI/UX Designer</p>
-          </div>
-          <div class="p3">
-            <p>
-              Passionate about creating beautiful, functional, and user centered
-              digital experiences that make a real difference in people's lives
-            </p>
-          </div>
-          <div class="button">
-            <a href='#portfolio'><button class="buttonq btn1">View My Work</button></a>
-            <a href='#contact'><button class="buttonq btn2">Get In Touch</button></a>
-          </div>
-        </div>
-        <div class="right">
-          <image
-            src="_DSC4865.jpg"
-          />
-        </div>
-      </div>
-    </section>
-    <section class="three" id='about'>
-      <div class="main-parts">
-        <div class="partone">
-          <h1>About Me</h1>
-          <p>Get to know more about my background and experience</p>
-        </div>
-        <div class="secondpart">
-          <div class="secondpartone">
-            <h2>My journey</h2>
-            <p>
-              I'm a passionate full-stack developer with over 5 years of
-              experience creating digital solutions that make a difference. My
-              journey began with a curiosity about how websites work, and it has
-              evolved into a deep love for crafting beautiful, functional
-              applications.
-            </p>
-            <p>
-              I specialize in modern web technologies and have a keen eye for
-              design. When I'm not coding, you can find me exploring new
-              technologies, contributing to open-source projects, or sharing
-              knowledge with the developer community.
-            </p>
-            <div class="secondpartpart">
-              <div class="projects">
-                <h5>50+</h5>
-                <p>Projects Completed</p>
-              </div>
-              <div class="experience">
-                <h5>5+</h5>
-                <p>Years of experience</p>
-              </div>
-            </div>
-          </div>
-          <div class="secondparttwo">
-            <div class="does">
-              <h6>What I Do</h6>
-              <div class="frontend">
-                <h7>Frontend Development</h7>
-                <p>Creating responsive and interactive user interfaces using modern frameworks</p>                </p>
-              </div>
-              <div class="backend">
-                <h7>Backend Development</h7>
-                <p>Building robust server-side applications and APIs</p>                </p>
-              </div>
-              <div class="figma">
-                <h7>UI/UX Design</h7>
-                <p>Designing user-centered experiences that are both beautiful and functional</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="technology" id="skills">
-      <div class="skills">
-        <h1>Skills & Technologies</h1>
-        <p>The tools and technologies I work with</p>
-      </div>
-      <div class="descriptions">
-        <div class="rimwe">
-          <h2>Frontend</h2>
-          <div class="react">
-            <span>React</span>
-            <div class="progress-bar"><div style="width: 90%"></div></div>
-            <span class="percentage">90%</span>
-          </div>
-          <div class="javascript">
-            <span>Javascript</span>
-            <div class="progress-bar"><div style="width: 90%"></div></div>
-            <span class="percentage">95%</span>
-          </div>
-          <div class="css">
-            <span>CSS/SCSS</span>
-            <div class="progress-bar"><div style="width: 90%"></div></div>
-            <span class="percentage">85%</span>
-          </div>
-        </div>
-        <div class="second">
-          <h2>Backend</h2>
-          <div class="react">
-            <span>React</span>
-            <div class="progress-bar"><div style="width: 90%"></div></div>
-            <span class="percentage">80%</span>
-          </div>
-          <div class="javascript">
-            <span>Javascript</span>
-            <div class="progress-bar"><div style="width: 90%"></div></div>
-            <span class="percentage">75%</span>
-          </div>
-          <div class="css">
-            <span>CSS/SCSS</span>
-            <div class="progress-bar"><div style="width: 90%"></div></div>
-            <span class="percentage">70%</span>
-          </div>
-        </div>
-        <div class="third">
-          <h2>Tools & Others</h2>
-          <div class="react">
-            <span>React</span>
-            <div class="progress-bar"><div style="width: 90%"></div></div>
-            <span class="percentage">85%</span>
-          </div>
-          <div class="javascript">
-            <span>Javascript</span>
-            <div class="progress-bar"><div style="width: 90%"></div></div>
-            <span class="percentage">80%</span>
-          </div>
-          <div class="css">
-            <span>CSS/SCSS</span>
-            <div class="progress-bar"><div style="width: 90%"></div></div>
-            <span class="percentage">65%</span>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="two" id="portfolio">
-      <div class='second-mainpart'>
-        <div class="headings">
-          <h1>My Portfolio</h1>
-          <p>Some of my recent work and projects</p>
-        </div>
-        <div class="feature">
-          <div class="cards">
-            <div class="first">
-              <div class="rect"></div>
-              <div class="words">
-                <h2>E-Commerce Platform</h2>
-                <p>A full-stack e-commerce solution with React and Node.js</p>
-                <h6>View Project</h6>
-              </div>
-            </div>
-            <div class="first">
-              <div class="rect"></div>
-              <div class="words">
-                <h2>Task Management App</h2>
-                <p>
-                  A collaborative task management application with real-time
-                  updates
-                </p>
-                <h6>View Project</h6>
-              </div>
-            </div>
-            <div class="first">
-              <div class="rect"></div>
-              <div class="words">
-                <h2>Weather Dashboard</h2>
-                <p>
-                  A beautiful weather application with location-based forecasts
-                </p>
-                <h6>View Project</h6>
-              </div>
-            </div>
-            <div class="first">
-              <div class="rect"></div>
-              <div class="words">
-                <h2>Social Media Dashboard</h2>
-                <p>Analytics dashboard for social media management</p>
-                <h6>View Project</h6>
-              </div>
-            </div>
-            <div class="first">
-              <div class="rect"></div>
-              <div class="words">
-                <h2>Blog Platform</h2>
-                <p>A modern blogging platform with CMS capabilities</p>              </p>
-                <h6>View Project</h6>
-              </div>
-            </div>
-            <div class="first">
-              <div class="rect"></div>
-              <div class="words">
-                <h2>Portfolio Website</h2>
-                <p>A responsive portfolio website for a creative agency</p>              </p>
-                <h6>View Project</h6>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="reachme" id="contact">
-      <div class='fourth-mainpart'>
-        <div class="cat">
-          <h1>Get In Touch</h1>
-          <p>Let's discuss your next project or just say hello</p>
-        </div>
-
-        <div class="mouse">
-          <div class="here">
-            <h2>Let's Connect</h2>
-            <p>
-              I'm always open to discussing new opportunities,interesting
-              projects, or just having a friendly chat about technology and design
-            </p>
-            <div class="Email">
-              <h4>Email</h4>
-              <p>pascalniyomukiza100@gmail.com</p>
-            </div>
-            <div class="Phone">
-              <h4>Phone</h4>
-              <p>+250 794245547</p>
-            </div>
-            <div class="Location">
-              <h4>Location</h4>
-              <p>ASYV NY</p>
-            </div>
-          </div>
-          <div class="there">
-            <h5>Name</h5>
-            <input type="text" value="Your name" />
-            <h5>Email</h5>
-            <input type="email" value="Your email" />
-            <h5>Subject</h5>
-            <input type="text" value="Project Discussion" />
-            <h5>Message</h5>
-            <textarea class="Message" id="This" name="Message" rows="4" cols="50">
-              Type your message here!</textarea
+  <body
+    class="bg-gray-50 dark:bg-bg-dark text-gray-900 dark:text-white transition-colors duration-300"
+  >
+    <!-- Navigation -->
+    <nav
+      class="fixed top-0 w-full bg-white/90 dark:bg-gray-900/90 backdrop-blur-md z-50 border-b border-gray-200 dark:border-gray-700"
+    >
+      <div class="container mx-auto px-6 py-4">
+        <div class="flex justify-between items-center">
+          <div class="text-2xl font-bold text-primary">Pascal Niyomukiza</div>
+          <div class="hidden md:flex space-x-8">
+            <a
+              href="#home"
+              class="nav-link text-gray-700 dark:text-gray-300 hover:text-primary transition-colors duration-300"
+              >Home</a
             >
-            <input class="Send" type="submit" value="Submit" />
+            <a
+              href="#about"
+              class="nav-link text-gray-700 dark:text-gray-300 hover:text-primary transition-colors duration-300"
+              >About</a
+            >
+            <a
+              href="#projects"
+              class="nav-link text-gray-700 dark:text-gray-300 hover:text-primary transition-colors duration-300"
+              >Projects</a
+            >
+            <a
+              href="#blog"
+              class="nav-link text-gray-700 dark:text-gray-300 hover:text-primary transition-colors duration-300"
+              >Blog</a
+            >
+            <a
+              href="#contact"
+              class="nav-link text-gray-700 dark:text-gray-300 hover:text-primary transition-colors duration-300"
+              >Contact</a
+            >
+          </div>
+          <div class="flex items-center gap-4">
+            <button
+              id="theme-toggle"
+              class="p-2 rounded-lg bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors duration-300"
+            >
+              <svg
+                id="moon-icon"
+                class="w-5 h-5 hidden dark:block"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"
+                />
+              </svg>
+              <svg
+                id="sun-icon"
+                class="w-5 h-5 block dark:hidden"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section
+      id="home"
+      class="min-h-screen flex items-center justify-center pt-20"
+    >
+      <div class="container mx-auto px-6">
+        <div
+          class="flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-16"
+        >
+          <!-- Text Content -->
+          <div
+            class="flex-1 text-center lg:text-left order-2 lg:order-1 max-w-2xl"
+          >
+            <p class="text-primary text-lg mb-4">Hello, I'm</p>
+            <h1
+              class="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 text-gray-900 dark:text-white"
+            >
+              Pascal Niyomukiza
+            </h1>
+
+            <!-- Tagline (user chose) -->
+            <p
+              class="text-xl md:text-2xl text-gray-600 dark:text-gray-300 mb-6"
+            >
+              Passionate Innovator, Health Advocate & Tech Visionary
+            </p>
+
+            <!-- Home description provided by user -->
+            <p
+              class="text-lg text-gray-500 dark:text-gray-400 mb-8 leading-relaxed"
+            >
+              I’m Pascal Niyomukiza — a dynamic student leader, creative
+              problem-solver, and technology enthusiast from Liquidnet Family
+              High School at Agahozo-Shalom Youth Village. My world revolves
+              around transforming ideas into solutions that empower people. From
+              building electronic devices that make life easier to leading
+              wellness initiatives that touch hundreds, I believe innovation
+              becomes meaningful only when it serves humanity.
+            </p>
+            <div
+              class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start"
+            >
+              <a
+                href="#projects"
+                class="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-full transition-all duration-300 inline-block font-medium"
+              >
+                View Projects
+              </a>
+              <a
+                href="#contact"
+                class="border-2 border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 px-8 py-3 rounded-full transition-all duration-300 inline-block font-medium"
+              >
+                Contact Me
+              </a>
+            </div>
+          </div>
+
+          <!-- Profile Picture -->
+          <div class="relative flex-shrink-0 order-1 lg:order-2">
+            <div class="w-80 h-80 rounded-full relative overflow-hidden">
+              <div
+                class="absolute inset-0 rounded-full bg-gradient-to-r from-primary to-blue-500 p-1"
+              >
+                <div
+                  class="w-full h-full rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center overflow-hidden"
+                >
+                  <img
+                    src="M&E_125.jpg"
+                    alt="Pascal Niyomukiza"
+                    class="w-full h-full object-cover rounded-full"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"
+                  />
+                  <div
+                    class="w-full h-full bg-gradient-to-br from-primary/80 to-blue-500/80 flex items-center justify-center rounded-full"
+                    style="display: none"
+                  >
+                    <svg
+                      class="w-32 h-32 text-white"
+                      fill="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"
+                      />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
-    <section class="galleries">
 
+    <!-- 🧭 ABOUT SECTION -->
+    <section id="about" class="py-20 bg-gray-50 dark:bg-gray-800">
+      <div
+        class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center"
+      >
+        <!-- Left: Rectangular Professional Photo -->
+        <div class="relative flex justify-center">
+          <div
+            class="rounded-2xl overflow-hidden shadow-2xl hover:shadow-blue-500/30 transform hover:scale-105 transition-all duration-500 bg-white dark:bg-gray-900"
+          >
+            <img
+              src="SG2025-2026_193.jpg"
+              alt="Pascal Niyomukiza receiving an award"
+              class="w-full h-auto object-cover"
+            />
+          </div>
+
+          <!-- Glow effect -->
+          <div
+            class="absolute -bottom-6 -right-6 bg-blue-600 text-white text-sm font-semibold py-3 px-5 rounded-xl shadow-lg"
+          >
+            💡 Innovator • Leader • Creator
+          </div>
+        </div>
+
+        <!-- Right: Text -->
+        <div>
+          <h2 class="text-4xl font-bold mb-6 text-gray-900 dark:text-white">
+            About Pascal
+          </h2>
+
+          <p class="text-gray-700 dark:text-gray-300 leading-relaxed">
+            Pascal Niyomukiza is a visionary student and changemaker at
+            Liquidnet Family High School, Agahozo-Shalom Youth Village, Rwanda.
+            He blends his passion for technology, health sciences, and
+            leadership to create solutions that inspire progress and foster
+            community well-being. With a strong foundation in Physics,
+            Chemistry, and Biology, Pascal bridges scientific understanding with
+            creative innovation — turning knowledge into action.
+          </p>
+
+          <p class="text-gray-700 dark:text-gray-300 leading-relaxed mt-4">
+            As the <strong>Minister of Health and Wellness</strong> in the
+            student government, Pascal has led groundbreaking health campaigns
+            like <em>Zero Monkeypox</em> and <em>Effective Handwashing</em>,
+            directly impacting over 500 people. He conducts hygiene inspections
+            across 24 family houses and organizes wellness sessions that
+            cultivate discipline, self-care, and community health awareness. His
+            leadership reflects not just responsibility but a deep compassion
+            for the well-being of others.
+          </p>
+
+          <p class="text-gray-700 dark:text-gray-300 leading-relaxed mt-4">
+            Beyond leadership, Pascal channels his innovation through
+            <strong>Jackal Tech Company Ltd</strong>, where he works on
+            life-changing electronic projects such as the
+            <em>Coin Counting Machine</em> and
+            <em>Smart Stick for the Blind</em>. He mentors young innovators,
+            teaching electronics, home automation, and project management —
+            nurturing the next wave of creators in Rwanda.
+          </p>
+
+          <p class="text-gray-700 dark:text-gray-300 leading-relaxed mt-4">
+            His intellectual curiosity expands into storytelling and critical
+            thinking. As
+            <strong
+              >Vice President of the Liquidnet Journalism and Magazine</strong
+            >, he empowers young writers to master the art of communication and
+            narrative-building. As a
+            <strong>Model United Nations Delegate</strong> and
+            <strong>Yale Young African Scholar</strong>, Pascal advocates for
+            African development, youth empowerment, and collaborative innovation
+            on global platforms.
+          </p>
+
+          <p class="text-gray-700 dark:text-gray-300 leading-relaxed mt-4">
+            Pascal’s journey is marked by excellence and integrity — from
+            earning the <strong>Best MUN Delegate Award</strong> and
+            <strong>Science Fair Distinction</strong> to being celebrated for
+            <strong>Academic Excellence</strong>. He stands as a rare blend of
+            intellect and empathy, whose mission is to build technologies that
+            heal, stories that unite, and ideas that endure.
+          </p>
+
+          <p class="text-gray-700 dark:text-gray-300 leading-relaxed mt-4">
+            Fluent in multiple languages and driven by purpose, Pascal envisions
+            a future where African youth rise as creators, not consumers — where
+            innovation becomes a language of hope, and leadership a tool for
+            transformation.
+          </p>
+        </div>
+      </div>
+
+      <!-- Highlight Cards -->
+      <div class="container mx-auto px-6 mt-16 grid md:grid-cols-3 gap-6">
+        <div
+          class="bg-white dark:bg-gray-900 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition"
+        >
+          <div class="text-3xl mb-3">💼</div>
+          <h3 class="text-lg font-semibold mb-2">
+            Minister of Health & Wellness
+          </h3>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">
+            Led health initiatives impacting 500+ people through leadership,
+            empathy, and innovation.
+          </p>
+        </div>
+
+        <div
+          class="bg-white dark:bg-gray-900 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition"
+        >
+          <div class="text-3xl mb-3">⚙️</div>
+          <h3 class="text-lg font-semibold mb-2">Tech Innovator</h3>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">
+            Developed projects under Jackal Tech Company Ltd — Smart Stick for
+            the Blind & Coin Counter.
+          </p>
+        </div>
+
+        <div
+          class="bg-white dark:bg-gray-900 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition"
+        >
+          <div class="text-3xl mb-3">🌍</div>
+          <h3 class="text-lg font-semibold mb-2">
+            Global Scholar & Storyteller
+          </h3>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">
+            Yale Young African Scholar, Best MUN Delegate, and journalism mentor
+            inspiring young voices.
+          </p>
+        </div>
+      </div>
     </section>
-    <footer class='footer'>
-      <h2>Pascal Niyomukiza</h2>
-      <p>Building the future, one line of code at a time.</p>
-      <p class="copyright">© 2025 Pascal Niyomukiza. All rights reserved.</p>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-gray-50 dark:bg-bg-dark">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl md:text-5xl font-bold mb-4">My Projects</h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- LEAP Management System -->
+          <div
+            class="bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300"
+          >
+            <div class="h-48 bg-green-500 flex items-center justify-center">
+              <div class="text-white text-center">
+                <h4 class="text-lg font-bold">LEAP Management System</h4>
+                <p class="text-sm mt-2">Student Activity Platform</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-3">LEAP Management System</h3>
+              <p
+                class="text-gray-600 dark:text-gray-400 mb-4 text-sm"
+                id="desc-leap"
+              >
+                The LEAP Management System is an intuitive platform designed to
+                streamline the selection and management of extracurricular
+                activities for students at Agahozo-Shalom Youth Village...
+                <span class="hidden" id="full-leap">
+                  By integrating technology and school leadership, Pascal
+                  envisioned a system that empowers learners to explore their
+                  passions, track progress, and build balanced
+                  academic-lifestyle experiences. This project embodies his
+                  philosophy: technology should simplify, support, and inspire
+                  growth.
+                </span>
+              </p>
+              <button
+                onclick="toggleReadMore('desc-leap', 'full-leap', this)"
+                class="text-primary text-sm hover:underline"
+              >
+                Read More
+              </button>
+
+              <div class="flex flex-wrap gap-2 mb-4 mt-4">
+                <span
+                  class="skill-tag bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200"
+                  >HTML</span
+                >
+                <span
+                  class="skill-tag bg-pink-100 text-pink-800 dark:bg-pink-900 dark:text-pink-200"
+                  >CSS</span
+                >
+                <span
+                  class="skill-tag bg-yellow-100 text-yellow-800 dark:bg-yellow-900 dark:text-yellow-200"
+                  >SQL</span
+                >
+                <span
+                  class="skill-tag bg-orange-100 text-orange-800 dark:bg-orange-900 dark:text-orange-200"
+                  >JavaScript</span
+                >
+              </div>
+              <div class="flex gap-4">
+                <a
+                  href="#"
+                  class="inline-flex items-center text-primary hover:underline text-sm"
+                  >GitHub</a
+                >
+                <a
+                  href="#"
+                  class="inline-flex items-center text-primary hover:underline text-sm"
+                  >Live Demo</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- My ePortfolio -->
+          <div
+            class="bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300"
+          >
+            <div
+              class="h-48 bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center"
+            >
+              <div class="text-white text-center">
+                <h4 class="text-lg font-bold">NP. Pascal Portfolio</h4>
+                <p class="text-sm mt-2">Personal Portfolio Website</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-3">My ePortfolio</h3>
+              <p
+                class="text-gray-600 dark:text-gray-400 mb-4 text-sm"
+                id="desc-portfolio"
+              >
+                This personal ePortfolio is more than a website — it’s a
+                reflection of Pascal Niyomukiza’s story as a young innovator,
+                health advocate, and STEM enthusiast...
+                <span class="hidden" id="full-portfolio">
+                  Built with clean code and bold imagination, it showcases his
+                  journey of merging science, leadership, and creativity to make
+                  meaningful impact. Every project displayed here represents his
+                  belief that technology gains its true beauty when it touches
+                  lives and inspires the next generation to build fearlessly.
+                </span>
+              </p>
+              <button
+                onclick="toggleReadMore('desc-portfolio', 'full-portfolio', this)"
+                class="text-primary text-sm hover:underline"
+              >
+                Read More
+              </button>
+
+              <div class="flex flex-wrap gap-2 mb-4 mt-4">
+                <span
+                  class="skill-tag bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200"
+                  >HTML</span
+                >
+                <span
+                  class="skill-tag bg-pink-100 text-pink-800 dark:bg-pink-900 dark:text-pink-200"
+                  >CSS</span
+                >
+                <span
+                  class="skill-tag bg-yellow-100 text-yellow-800 dark:bg-yellow-900 dark:text-yellow-200"
+                  >Tailwind</span
+                >
+                <span
+                  class="skill-tag bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-200"
+                  >JavaScript</span
+                >
+              </div>
+              <div class="flex gap-4">
+                <a
+                  href="#"
+                  class="inline-flex items-center text-primary hover:underline text-sm"
+                  >GitHub</a
+                >
+                <a
+                  href="#"
+                  class="inline-flex items-center text-primary hover:underline text-sm"
+                  >Live Demo</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Coin Counting Machine -->
+          <div
+            class="bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300"
+          >
+            <div
+              class="h-48 bg-gradient-to-br from-green-500 to-teal-600 flex items-center justify-center"
+            >
+              <div class="text-white text-center">
+                <h4 class="text-lg font-bold">Coin Counting Machine</h4>
+                <p class="text-sm mt-2">Electronics & Automation Project</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-3">Coin Counting Machine</h3>
+              <p
+                class="text-gray-600 dark:text-gray-400 mb-4 text-sm"
+                id="desc-coin"
+              >
+                Designed and built under
+                <strong>Jackal Tech Company Ltd</strong>, this innovative device
+                automates the counting and categorization of coins using sensors
+                and microcontrollers...
+                <span class="hidden" id="full-coin">
+                  Pascal’s creation was born out of a passion for electronics
+                  and problem-solving — turning a simple idea into a functional,
+                  real-world solution that saves time and inspires ingenuity.
+                </span>
+              </p>
+              <button
+                onclick="toggleReadMore('desc-coin', 'full-coin', this)"
+                class="text-primary text-sm hover:underline"
+              >
+                Read More
+              </button>
+
+              <div class="flex flex-wrap gap-2 mb-4 mt-4">
+                <span
+                  class="skill-tag bg-teal-100 text-teal-800 dark:bg-teal-900 dark:text-teal-200"
+                  >Arduino</span
+                >
+                <span
+                  class="skill-tag bg-yellow-100 text-yellow-800 dark:bg-yellow-900 dark:text-yellow-200"
+                  >C++</span
+                >
+                <span
+                  class="skill-tag bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-200"
+                  >Sensors</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Plastic Bottle Cutter -->
+          <div
+            class="bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300"
+          >
+            <div
+              class="h-48 bg-gradient-to-br from-blue-500 to-teal-500 flex items-center justify-center"
+            >
+              <div class="text-white text-center">
+                <h4 class="text-lg font-bold">Plastic Bottle Cutter</h4>
+                <p class="text-sm mt-2">Recycling & Automation Project</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-3">Plastic Bottle Cutter</h3>
+              <p
+                class="text-gray-600 dark:text-gray-400 mb-4 text-sm"
+                id="desc-bottle"
+              >
+                A mechanical device designed to safely cut plastic bottles into
+                smaller pieces for recycling and craft purposes...
+                <span class="hidden" id="full-bottle">
+                  Pascal’s design incorporates user safety, efficiency, and
+                  modularity. This project demonstrates innovation in
+                  environmental sustainability by promoting recycling and
+                  creative reuse of plastic waste.
+                </span>
+              </p>
+              <button
+                onclick="toggleReadMore('desc-bottle', 'full-bottle', this)"
+                class="text-primary text-sm hover:underline"
+              >
+                Read More
+              </button>
+
+              <div class="flex flex-wrap gap-2 mb-4 mt-4">
+                <span
+                  class="skill-tag bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-200"
+                  >Arduino</span
+                >
+                <span
+                  class="skill-tag bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200"
+                  >C++</span
+                >
+                <span
+                  class="skill-tag bg-yellow-100 text-yellow-800 dark:bg-yellow-900 dark:text-yellow-200"
+                  >Motors</span
+                >
+              </div>
+              <div class="flex gap-4">
+                <a
+                  href="#"
+                  class="inline-flex items-center text-primary hover:underline text-sm"
+                  >GitHub</a
+                >
+                <a
+                  href="#"
+                  class="inline-flex items-center text-primary hover:underline text-sm"
+                  >Live Demo</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Bluetooth Controlled Car -->
+          <div
+            class="bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300"
+          >
+            <div
+              class="h-48 bg-gradient-to-br from-purple-500 to-indigo-600 flex items-center justify-center"
+            >
+              <div class="text-white text-center">
+                <h4 class="text-lg font-bold">Bluetooth Controlled Car</h4>
+                <p class="text-sm mt-2">Electronics & Robotics Project</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-3">
+                Bluetooth Controlled Car
+              </h3>
+              <p
+                class="text-gray-600 dark:text-gray-400 mb-4 text-sm"
+                id="desc-car"
+              >
+                A remote-controlled car operated via Bluetooth, designed to
+                demonstrate robotics control and mobile app integration...
+                <span class="hidden" id="full-car">
+                  Pascal’s project combines Arduino programming, motor control,
+                  and Bluetooth communication. The car showcases real-time
+                  responsiveness and highlights his expertise in embedded
+                  systems.
+                </span>
+              </p>
+              <button
+                onclick="toggleReadMore('desc-car', 'full-car', this)"
+                class="text-primary text-sm hover:underline"
+              >
+                Read More
+              </button>
+
+              <div class="flex flex-wrap gap-2 mb-4 mt-4">
+                <span
+                  class="skill-tag bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-200"
+                  >Arduino</span
+                >
+                <span
+                  class="skill-tag bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200"
+                  >C++</span
+                >
+                <span
+                  class="skill-tag bg-indigo-100 text-indigo-800 dark:bg-indigo-900 dark:text-indigo-200"
+                  >Bluetooth</span
+                >
+              </div>
+              <div class="flex gap-4">
+                <a
+                  href="#"
+                  class="inline-flex items-center text-primary hover:underline text-sm"
+                  >GitHub</a
+                >
+                <a
+                  href="#"
+                  class="inline-flex items-center text-primary hover:underline text-sm"
+                  >Live Demo</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- STEAM Book -->
+          <div
+            class="bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300"
+          >
+            <div
+              class="h-48 bg-gradient-to-br from-yellow-500 to-orange-500 flex items-center justify-center"
+            >
+              <div class="text-white text-center">
+                <h4 class="text-lg font-bold">STEAM Book</h4>
+                <p class="text-sm mt-2">Educational STEM Publication</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-3">STEAM Book</h3>
+              <p
+                class="text-gray-600 dark:text-gray-400 mb-4 text-sm"
+                id="desc-steam"
+              >
+                A nonfiction book aimed at high school students to inspire STEM
+                learning through hands-on activities, experiments, and
+                real-world applications...
+                <span class="hidden" id="full-steam">
+                  The STEAM Book emphasizes interactive learning, reflection
+                  checkpoints, and showcases successful STEM projects. It
+                  reflects Pascal’s mission to empower young learners to think
+                  critically and innovate confidently.
+                </span>
+              </p>
+              <button
+                onclick="toggleReadMore('desc-steam', 'full-steam', this)"
+                class="text-primary text-sm hover:underline"
+              >
+                Read More
+              </button>
+
+              <div class="flex flex-wrap gap-2 mb-4 mt-4">
+                <span
+                  class="skill-tag bg-yellow-100 text-yellow-800 dark:bg-yellow-900 dark:text-yellow-200"
+                  >Research</span
+                >
+                <span
+                  class="skill-tag bg-red-100 text-red-800 dark:bg-red-900 dark:text-red-200"
+                  >Writing</span
+                >
+                <span
+                  class="skill-tag bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200"
+                  >STEM</span
+                >
+              </div>
+              <div class="flex gap-4">
+                <a
+                  href="#"
+                  class="inline-flex items-center text-primary hover:underline text-sm"
+                  >Preview</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Library Book Tracker -->
+          <div
+            class="bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300"
+          >
+            <div
+              class="h-48 bg-gradient-to-br from-indigo-500 to-purple-500 flex items-center justify-center"
+            >
+              <div class="text-white text-center">
+                <h4 class="text-lg font-bold">Library Book Tracker</h4>
+                <p class="text-sm mt-2">Library Management App</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-3">Library Book Tracker</h3>
+              <p
+                class="text-gray-600 dark:text-gray-400 mb-4 text-sm"
+                id="desc-library"
+              >
+                A web application to manage library books, track checkouts, and
+                monitor returns efficiently...
+                <span class="hidden" id="full-library">
+                  Pascal’s Library Book Tracker automates record keeping,
+                  reduces errors, and improves user experience. The project
+                  highlights practical database management and front-end
+                  interface design.
+                </span>
+              </p>
+              <button
+                onclick="toggleReadMore('desc-library', 'full-library', this)"
+                class="text-primary text-sm hover:underline"
+              >
+                Read More
+              </button>
+
+              <div class="flex flex-wrap gap-2 mb-4 mt-4">
+                <span
+                  class="skill-tag bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200"
+                  >HTML</span
+                >
+                <span
+                  class="skill-tag bg-yellow-100 text-yellow-800 dark:bg-yellow-900 dark:text-yellow-200"
+                  >SQL</span
+                >
+                <span
+                  class="skill-tag bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-200"
+                  >JavaScript</span
+                >
+              </div>
+              <div class="flex gap-4">
+                <a
+                  href="#"
+                  class="inline-flex items-center text-primary hover:underline text-sm"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Sales Management System -->
+          <div
+            class="bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300"
+          >
+            <div
+              class="h-48 bg-gradient-to-br from-green-500 to-lime-500 flex items-center justify-center"
+            >
+              <div class="text-white text-center">
+                <h4 class="text-lg font-bold">Sales Management System</h4>
+                <p class="text-sm mt-2">Business Management App</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-3">
+                Sales Management System
+              </h3>
+              <p
+                class="text-gray-600 dark:text-gray-400 mb-4 text-sm"
+                id="desc-sales"
+              >
+                A digital platform for managing sales, customer data, and
+                inventory seamlessly...
+                <span class="hidden" id="full-sales">
+                  This project allows Pascal to demonstrate skills in database
+                  design, reporting, and automating business workflows to
+                  improve efficiency and data accuracy.
+                </span>
+              </p>
+              <button
+                onclick="toggleReadMore('desc-sales', 'full-sales', this)"
+                class="text-primary text-sm hover:underline"
+              >
+                Read More
+              </button>
+
+              <div class="flex flex-wrap gap-2 mb-4 mt-4">
+                <span
+                  class="skill-tag bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200"
+                  >HTML</span
+                >
+                <span
+                  class="skill-tag bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-200"
+                  >SQL</span
+                >
+                <span
+                  class="skill-tag bg-orange-100 text-orange-800 dark:bg-orange-900 dark:text-orange-200"
+                  >JavaScript</span
+                >
+              </div>
+              <div class="flex gap-4">
+                <a
+                  href="#"
+                  class="inline-flex items-center text-primary hover:underline text-sm"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Solar Irrigation System -->
+          <div
+            class="bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300"
+          >
+            <div
+              class="h-48 bg-gradient-to-br from-yellow-500 to-green-600 flex items-center justify-center"
+            >
+              <div class="text-white text-center">
+                <h4 class="text-lg font-bold">Solar Irrigation System</h4>
+                <p class="text-sm mt-2">Sustainable Agriculture Project</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-3">
+                Solar Irrigation System
+              </h3>
+              <p
+                class="text-gray-600 dark:text-gray-400 mb-4 text-sm"
+                id="desc-solar"
+              >
+                An automated irrigation system powered by solar energy to water
+                crops efficiently...
+                <span class="hidden" id="full-solar">
+                  Pascal’s system incorporates sensors and solar panels to
+                  optimize water usage, reduce labor, and promote sustainable
+                  farming. It’s a perfect blend of renewable energy and
+                  practical innovation.
+                </span>
+              </p>
+              <button
+                onclick="toggleReadMore('desc-solar', 'full-solar', this)"
+                class="text-primary text-sm hover:underline"
+              >
+                Read More
+              </button>
+
+              <div class="flex flex-wrap gap-2 mb-4 mt-4">
+                <span
+                  class="skill-tag bg-yellow-100 text-yellow-800 dark:bg-yellow-900 dark:text-yellow-200"
+                  >Solar</span
+                >
+                <span
+                  class="skill-tag bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-200"
+                  >Arduino</span
+                >
+                <span
+                  class="skill-tag bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200"
+                  >Sensors</span
+                >
+              </div>
+              <div class="flex gap-4">
+                <a
+                  href="#"
+                  class="inline-flex items-center text-primary hover:underline text-sm"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Read More JS -->
+      <script>
+        function toggleReadMore(descId, fullId, btn) {
+          const fullText = document.getElementById(fullId);
+          if (fullText.classList.contains("hidden")) {
+            fullText.classList.remove("hidden");
+            btn.textContent = "Read Less";
+          } else {
+            fullText.classList.add("hidden");
+            btn.textContent = "Read More";
+            document
+              .getElementById(descId)
+              .scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        }
+      </script>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="py-20 bg-white dark:bg-gray-900">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl md:text-5xl font-bold mb-4">Latest Articles</h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Article 1 -->
+          <article
+            class="bg-gray-50 dark:bg-gray-800 rounded-xl overflow-hidden hover:shadow-lg transition-shadow duration-300"
+          >
+            <div
+              class="h-48 bg-gradient-to-br from-green-500 to-teal-600 flex items-center justify-center"
+            >
+              <svg
+                class="w-16 h-16 text-white"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 8c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4zm0 0V4m0 16v-4m8-4h-4m-8 0H4"
+                />
+              </svg>
+            </div>
+            <div class="p-6">
+              <div
+                class="text-sm text-gray-500 dark:text-gray-400 mb-2 flex items-center"
+              >
+                <svg
+                  class="w-4 h-4 mr-1"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+                  />
+                </svg>
+                September 18, 2025
+              </div>
+              <h3 class="text-xl font-semibold mb-3">
+                Building Wellness Through Innovation: The Journey of Youth
+                Health Leadership
+              </h3>
+              <p class="text-gray-600 dark:text-gray-400 mb-4">
+                As the Minister of Health and Wellness, Pascal explores how
+                technology, awareness, and compassion can merge to create
+                healthier schools. From handwashing campaigns to digital
+                monitoring of hygiene activities, this article uncovers his
+                approach to youth leadership — innovation with empathy.
+              </p>
+              <a href="#" class="text-primary hover:underline font-medium"
+                >Read More →</a
+              >
+            </div>
+          </article>
+
+          <!-- Article 2 -->
+          <article
+            class="bg-gray-50 dark:bg-gray-800 rounded-xl overflow-hidden hover:shadow-lg transition-shadow duration-300"
+          >
+            <div
+              class="h-48 bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center"
+            >
+              <svg
+                class="w-16 h-16 text-white"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"
+                />
+              </svg>
+            </div>
+            <div class="p-6">
+              <div
+                class="text-sm text-gray-500 dark:text-gray-400 mb-2 flex items-center"
+              >
+                <svg
+                  class="w-4 h-4 mr-1"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+                  />
+                </svg>
+                October 2, 2025
+              </div>
+              <h3 class="text-xl font-semibold mb-3">
+                From Circuits to Change: My Path in Electronics for Humanity
+              </h3>
+              <p class="text-gray-600 dark:text-gray-400 mb-4">
+                What if engineering could see, hear, and care? Pascal dives into
+                his projects — from the Coin Counting Machine to the Smart Stick
+                for the Blind — revealing how curiosity and compassion can power
+                invention. Every wire, code, and circuit becomes a heartbeat of
+                purpose.
+              </p>
+              <a href="#" class="text-primary hover:underline font-medium"
+                >Read More →</a
+              >
+            </div>
+          </article>
+
+          <!-- Article 3 -->
+          <article
+            class="bg-gray-50 dark:bg-gray-800 rounded-xl overflow-hidden hover:shadow-lg transition-shadow duration-300"
+          >
+            <div
+              class="h-48 bg-gradient-to-br from-blue-600 to-cyan-500 flex items-center justify-center"
+            >
+              <svg
+                class="w-16 h-16 text-white"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"
+                />
+              </svg>
+            </div>
+            <div class="p-6">
+              <div
+                class="text-sm text-gray-500 dark:text-gray-400 mb-2 flex items-center"
+              >
+                <svg
+                  class="w-4 h-4 mr-1"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+                  />
+                </svg>
+                November 5, 2025
+              </div>
+              <h3 class="text-xl font-semibold mb-3">
+                The Power of Youth Leadership: Inspiring the Next Innovators
+              </h3>
+              <p class="text-gray-600 dark:text-gray-400 mb-4">
+                Drawing from his experience as Vice President of the Liquidnet
+                Journalism Club and Round Table Adviser in I-LEAD, Pascal
+                reflects on how authentic leadership begins with listening,
+                mentoring, and inspiring others to rise. Leadership, he
+                believes, is not about standing out — it’s about lighting the
+                path for others.
+              </p>
+              <a href="#" class="text-primary hover:underline font-medium"
+                >Read More →</a
+              >
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 📬 CONTACT SECTION -->
+    <section
+      id="contact"
+      class="py-20 bg-gradient-to-br from-blue-50 to-white dark:from-gray-900 dark:to-gray-800"
+    >
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h2
+            class="text-4xl md:text-5xl font-bold mb-4 text-gray-900 dark:text-white"
+          >
+            Let's Build Impact Together
+          </h2>
+          <p class="text-gray-600 dark:text-gray-400 text-lg max-w-2xl mx-auto">
+            Whether you’re a fellow innovator, educator, or changemaker — I’d
+            love to connect. Collaboration turns ideas into meaningful action.
+            Let’s create, inspire, and redefine youth innovation.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12">
+          <!-- LEFT: Contact Info -->
+          <div class="space-y-8">
+            <h3
+              class="text-2xl font-semibold mb-8 text-gray-800 dark:text-gray-200"
+            >
+              Reach Me Directly
+            </h3>
+
+            <div class="flex items-start space-x-4">
+              <div class="bg-blue-600 p-3 rounded-full text-white">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="w-6 h-6"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M16 12H8m8 4H8m2-8h8m-6 12H6a2 2 0 01-2-2V6a2 2 0 012-2h12a2 2 0 012 2v7"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-semibold text-gray-800 dark:text-gray-200">
+                  Email
+                </h4>
+                <p class="text-gray-600 dark:text-gray-400">
+                  pascalniyomukiza100@gmail.com
+                </p>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-4">
+              <div class="bg-blue-600 p-3 rounded-full text-white">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="w-6 h-6"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M3 5a2 2 0 012-2h3.28a2 2 0 011.64.89l1.54 2.32a2 2 0 001.64.89h3.28a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2V5z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-semibold text-gray-800 dark:text-gray-200">
+                  Phone
+                </h4>
+                <p class="text-gray-600 dark:text-gray-400">+250 794 745 542</p>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-4">
+              <div class="bg-blue-600 p-3 rounded-full text-white">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="w-6 h-6"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M17.657 16.657L13.414 12.414A4 4 0 1112 13.414l4.243 4.243a1 1 0 001.414-1.414z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-semibold text-gray-800 dark:text-gray-200">
+                  Location
+                </h4>
+                <p class="text-gray-600 dark:text-gray-400">
+                  Agahozo-Shalom Youth Village, Rwamagana, Rwanda
+                </p>
+              </div>
+            </div>
+
+            <!-- Socials -->
+            <div class="mt-10 flex space-x-5">
+              <a
+                href="#"
+                class="text-blue-600 dark:text-blue-400 hover:scale-125 transition transform"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="w-6 h-6"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M22.23 5.924a8.408 8.408 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.27 8.27 0 01-2.605.982A4.107 4.107 0 0015.447 4a4.107 4.107 0 00-4.1 4.104c0 .322.037.635.107.935a11.65 11.65 0 01-8.457-4.287 4.07 4.07 0 00-.556 2.062c0 1.423.725 2.68 1.826 3.414a4.1 4.1 0 01-1.858-.512v.05a4.107 4.107 0 003.293 4.026 4.13 4.13 0 01-1.852.07 4.113 4.113 0 003.838 2.85A8.239 8.239 0 012 18.407a11.616 11.616 0 006.29 1.844c7.547 0 11.676-6.252 11.676-11.676 0-.178-.004-.355-.012-.53A8.292 8.292 0 0022.23 5.924z"
+                  />
+                </svg>
+              </a>
+
+              <a
+                href="#"
+                class="text-blue-600 dark:text-blue-400 hover:scale-125 transition transform"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="w-6 h-6"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5v-14c0-2.76-2.24-5-5-5zm-8 19h-3v-9h3v9zm-1.5-10.3a1.75 1.75 0 110-3.5 1.75 1.75 0 010 3.5zm11.5 10.3h-3v-4.8c0-1.2-.4-2-1.4-2-0.8 0-1.3.5-1.5 1.1-.1.2-.1.5-.1.8v4.9h-3v-9h3v1.3c.4-.7 1.2-1.7 3-1.7 2.2 0 3.9 1.4 3.9 4.4v5z"
+                  />
+                </svg>
+              </a>
+
+              <a
+                href="#"
+                class="text-blue-600 dark:text-blue-400 hover:scale-125 transition transform"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="w-6 h-6"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M12 2.04c-5.507 0-9.96 4.453-9.96 9.96 0 4.419 2.868 8.167 6.839 9.491.5.093.682-.217.682-.482 0-.237-.009-.865-.014-1.697-2.782.605-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.907-.621.069-.608.069-.608 1.004.07 1.532 1.031 1.532 1.031.892 1.527 2.341 1.086 2.912.831.091-.647.349-1.086.635-1.336-2.221-.253-4.555-1.112-4.555-4.946 0-1.093.39-1.987 1.03-2.688-.103-.253-.447-1.271.098-2.648 0 0 .84-.27 2.75 1.025a9.58 9.58 0 012.5-.336 9.6 9.6 0 012.5.336c1.91-1.295 2.75-1.025 2.75-1.025.545 1.377.201 2.395.099 2.648.64.701 1.03 1.595 1.03 2.688 0 3.843-2.336 4.69-4.563 4.938.36.312.681.927.681 1.868 0 1.349-.012 2.438-.012 2.769 0 .267.18.578.687.48a9.968 9.968 0 006.834-9.487c0-5.507-4.453-9.96-9.96-9.96z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- RIGHT: Contact Form -->
+          <div
+            class="bg-white dark:bg-gray-900 p-8 rounded-2xl shadow-xl hover:shadow-blue-300/20 transition"
+          >
+            <h3
+              class="text-2xl font-semibold mb-6 text-gray-800 dark:text-gray-100"
+            >
+              Send a Message
+            </h3>
+            <form class="space-y-6">
+              <input
+                type="text"
+                placeholder="Your Name"
+                class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-transparent focus:ring-2 focus:ring-blue-500 outline-none"
+                required
+              />
+              <input
+                type="email"
+                placeholder="Your Email"
+                class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-transparent focus:ring-2 focus:ring-blue-500 outline-none"
+                required
+              />
+              <textarea
+                rows="5"
+                placeholder="Your Message"
+                class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-transparent focus:ring-2 focus:ring-blue-500 outline-none"
+                required
+              ></textarea>
+              <button
+                type="submit"
+                class="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-lg font-semibold transition"
+              >
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Footer -->
+    <footer class="bg-gray-900 dark:bg-black text-white mt-auto">
+      <div
+        class="container mx-auto px-6 py-16 flex flex-col items-center space-y-6 text-center"
+      >
+        <!-- Signature Motto -->
+        <div>
+          <h3 class="text-3xl md:text-4xl font-bold mb-2 tracking-wide">
+            Pascal Niyomukiza
+          </h3>
+          <p class="text-gray-400 text-lg md:text-xl italic max-w-xl mx-auto">
+            “Driven by purpose. Guided by innovation. Building a healthier,
+            brighter world.”
+          </p>
+        </div>
+
+        <!-- Divider -->
+        <div class="w-24 h-1 bg-primary rounded-full"></div>
+
+        <!-- Social Icons -->
+        <div class="flex justify-center space-x-6 pt-4">
+          <!-- Twitter -->
+          <a
+            href="#"
+            class="text-gray-400 hover:text-primary transition-colors duration-300"
+          >
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.746-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24c6.624 0 11.99-5.367 11.99-12.013C24.007 5.367 18.641.001 12.017.001z"
+              />
+            </svg>
+          </a>
+          <!-- LinkedIn -->
+          <a
+            href="#"
+            class="text-gray-400 hover:text-primary transition-colors duration-300"
+          >
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+              />
+            </svg>
+          </a>
+          <!-- GitHub -->
+          <a
+            href="#"
+            class="text-gray-400 hover:text-primary transition-colors duration-300"
+          >
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+              />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Footer Info -->
+        <div class="text-gray-500 text-sm md:text-base pt-6">
+          <p>© 2025 Pascal Niyomukiza — All Rights Reserved</p>
+          <p class="text-gray-400">
+            Designed & Built with ❤️ and relentless curiosity
+          </p>
+        </div>
+      </div>
     </footer>
+
+    <script>
+      // Theme toggle functionality
+      const themeToggle = document.getElementById("theme-toggle");
+      const html = document.documentElement;
+      const currentTheme = localStorage.getItem("theme") || "light";
+      if (currentTheme === "dark") html.classList.add("dark");
+
+      themeToggle.addEventListener("click", () => {
+        html.classList.toggle("dark");
+        const newTheme = html.classList.contains("dark") ? "dark" : "light";
+        localStorage.setItem("theme", newTheme);
+      });
+
+      // Smooth scrolling for navigation links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      });
+
+      // Active navigation link highlighting
+      const navLinks = document.querySelectorAll(".nav-link");
+      const sections = document.querySelectorAll("section");
+
+      function updateActiveNav() {
+        let current = "";
+        sections.forEach((section) => {
+          const sectionTop = section.offsetTop - 120;
+          if (pageYOffset >= sectionTop) {
+            current = section.getAttribute("id");
+          }
+        });
+
+        navLinks.forEach((link) => {
+          link.classList.remove("active");
+          if (link.getAttribute("href").substring(1) === current) {
+            link.classList.add("active");
+          }
+        });
+      }
+
+      window.addEventListener("scroll", updateActiveNav);
+      updateActiveNav();
+
+      // Simple contact form submit feedback
+      document.querySelectorAll("form").forEach((form) => {
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          const btn = this.querySelector('button[type="submit"]');
+          if (btn) {
+            const original = btn.textContent;
+            btn.textContent = "Sending...";
+            btn.disabled = true;
+            setTimeout(() => {
+              btn.textContent = "Message Sent!";
+              btn.classList.add("bg-green-500", "hover:bg-green-600");
+              btn.classList.remove("bg-primary");
+              this.reset();
+              setTimeout(() => {
+                btn.textContent = original;
+                btn.disabled = false;
+                btn.classList.remove("bg-green-500", "hover:bg-green-600");
+                btn.classList.add("bg-primary");
+              }, 2500);
+            }, 1200);
+          } else {
+            alert("Form submitted (demo).");
+            this.reset();
+          }
+        });
+      });
+
+      // Intersection observer for section animations
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: "0px 0px -50px 0px",
+      };
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting)
+            entry.target.classList.add("section-active");
+        });
+      }, observerOptions);
+      document
+        .querySelectorAll("section")
+        .forEach((section) => observer.observe(section));
+    </script>
   </body>
 </html>
